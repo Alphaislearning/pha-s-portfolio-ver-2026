@@ -1,0 +1,539 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Editor Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&amp;family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&amp;display=swap"
+      rel="stylesheet" />
+    <style>
+      /* Custom scrollbar to match theme */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #2b0b0e;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #5c141a;
+        border-radius: 4px;
+      }
+      .mask-image-gradient {
+        mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        -webkit-mask-image: linear-gradient(
+          to bottom,
+          black 80%,
+          transparent 100%
+        );
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[#2b0b0e] text-[#fae1c3] font-sans antialiased selection:bg-[#5c141a] selection:text-white overflow-x-hidden">
+    <!-- Main Container -->
+    <main class="w-full max-w-5xl mx-auto px-4 md:px-8 pt-8 pb-20 relative">
+      <!-- Header / Hero Section -->
+      <header
+        class="relative h-[600px] md:h-[700px] w-full mb-24 flex justify-center items-end overflow-hidden rounded-3xl bg-gradient-to-b from-[#3a0e12] to-[#2b0b0e] border border-white/5 shadow-2xl shadow-black/50">
+        <!-- Background Typography -->
+        <h1
+          class="absolute top-[-20px] left-1/2 -translate-x-1/2 text-[18vw] md:text-[9rem] lg:text-[11rem] font-serif leading-none tracking-tighter opacity-30 text-[#4a1217] z-0 select-none font-medium whitespace-nowrap">
+          Showreel
+        </h1>
+
+        <!-- Left Side Info -->
+        <div
+          class="absolute left-6 md:left-12 top-1/2 -translate-y-1/2 z-20 hidden md:block">
+          <div
+            class="flex flex-col gap-2 font-black text-4xl lg:text-5xl leading-none tracking-tighter text-[#fae1c3]">
+            <span>CUT</span>
+            <span>SFX</span>
+            <span>COLOR</span>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div
+          class="absolute bottom-8 left-6 md:left-12 z-20 flex gap-8 text-xs font-medium tracking-widest uppercase opacity-70">
+          <div class="flex flex-col gap-1">
+            <span class="text-[10px] opacity-50">vimeo:</span>
+            <span class="border-b border-white/20 pb-0.5">user.cuts</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-[10px] opacity-50">yt:</span>
+            <span class="border-b border-white/20 pb-0.5">channel.edit</span>
+          </div>
+        </div>
+
+        <!-- Main Portrait Image (Cinematic) -->
+        <div
+          class="relative z-10 h-[85%] w-auto aspect-[3/4] md:aspect-auto self-end flex items-end justify-center">
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-[#2b0b0e] via-transparent to-transparent z-20 h-full w-full"></div>
+          <!-- Cinematic Camera/Editor Shot -->
+          <img
+            src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&amp;w=2070&amp;auto=format&amp;fit=crop"
+            alt="Filmmaker"
+            class="h-full w-full object-cover rounded-t-full md:rounded-t-none md:rounded-lg mask-image-gradient brightness-90 contrast-125" />
+        </div>
+
+        <!-- Right Side Typography -->
+        <div
+          class="absolute right-4 md:right-8 bottom-20 md:bottom-32 z-20 flex flex-col items-end leading-[0.85]">
+          <span class="text-xs tracking-[0.3em] mb-2 opacity-80 self-end mr-1"
+            >POST-PROD</span
+          >
+          <span
+            class="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter text-[#fae1c3] mix-blend-overlay opacity-90"
+            >VIDEO</span
+          >
+          <span
+            class="text-6xl md:text-8xl lg:text-9xl font-black tracking-tighter text-[#fae1c3] pl-12"
+            >EDITOR</span
+          >
+        </div>
+      </header>
+
+      <!-- Who am I? Section -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-24">
+        <!-- Left: 3D Object/Image -->
+        <div
+          class="md:col-span-4 relative h-80 md:h-auto bg-gradient-to-br from-[#451015] to-[#2b0b0e] rounded-2xl overflow-hidden border border-white/5 shadow-lg group">
+          <!-- Film Grain Background Effect -->
+          <div
+            class="absolute inset-0 opacity-30 bg-[url('https://www.transparenttextures.com/patterns/black-felt.png')] mix-blend-overlay"></div>
+          <div class="absolute top-4 left-4 z-10">
+            <h2
+              class="font-serif text-3xl md:text-4xl italic tracking-tight text-[#fae1c3]">
+              Стиль
+            </h2>
+            <p class="text-xs opacity-60 mt-1 font-sans">Visual Style</p>
+          </div>
+          <!-- Abstract Film Reel/Camera Object -->
+          <img
+            src="https://images.unsplash.com/photo-1574717432722-19e6eb58f260?q=80&amp;w=1760&amp;auto=format&amp;fit=crop"
+            alt="Film Reel"
+            class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-full object-cover opacity-80 transition-transform duration-500 group-hover:scale-110" />
+        </div>
+
+        <!-- Right: Text Content -->
+        <div
+          class="md:col-span-8 bg-[#360d11]/50 rounded-2xl p-8 border border-white/5 relative overflow-hidden">
+          <div
+            class="absolute -right-10 -top-10 w-64 h-64 bg-red-900/20 rounded-full blur-3xl"></div>
+
+          <div
+            class="space-y-6 relative z-10 text-lg md:text-xl font-light leading-relaxed text-[#f0dcc5]">
+            <p>
+              <span class="text-[#ff9e9e] font-medium"
+                >Visual Storytelling</span
+              >
+              is not just about cutting footage; it's about rhythm, emotion, and
+              flow.
+            </p>
+            <p>
+              I specialize in post-production, mastering the industry standards
+              to deliver cinematic results:
+              <br /><span
+                class="text-white/60 text-base flex items-center gap-2 mt-2"
+                ><iconify-icon
+                  icon="solar:monitor-camera-linear"
+                  class="text-[#ff9e9e]"></iconify-icon>
+                Adobe Premiere Pro, After Effects</span
+              >
+              <br /><span
+                class="text-white/60 text-base flex items-center gap-2"
+                ><iconify-icon
+                  icon="solar:palette-linear"
+                  class="text-[#ff9e9e]"></iconify-icon>
+                DaVinci Resolve (Color Grading)</span
+              >
+              <br /><span
+                class="text-white/60 text-base flex items-center gap-2"
+                ><iconify-icon
+                  icon="solar:music-note-slider-linear"
+                  class="text-[#ff9e9e]"></iconify-icon>
+                Sound Design &amp; Mixing</span
+              >
+              <br /><span
+                class="text-white/60 text-base flex items-center gap-2"
+                ><iconify-icon
+                  icon="solar:text-field-linear"
+                  class="text-[#ff9e9e]"></iconify-icon>
+                Typography &amp; Motion Graphics</span
+              >
+            </p>
+            <p>
+              From
+              <span class="font-medium text-[#fae1c3]">dynamic reels</span> to
+              full-scale commercials, I turn raw footage into compelling
+              narratives.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workflow Section -->
+      <section class="mb-24">
+        <h2
+          class="font-serif text-4xl md:text-5xl tracking-tight mb-10 text-center md:text-left">
+          workflow
+          <span
+            class="block text-sm font-sans tracking-widest uppercase mt-2 opacity-50"
+            >Production Pipeline</span
+          >
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Stage 1 -->
+          <div
+            class="group bg-[#360d11] p-6 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
+            <div class="flex items-start gap-4">
+              <div class="p-2 bg-white/10 rounded-lg text-[#fae1c3]">
+                <iconify-icon
+                  icon="solar:clapperboard-text-linear"
+                  width="24"
+                  height="24"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-xl font-medium tracking-tight uppercase mb-2">
+                  Brief &amp; Script
+                </h3>
+                <p class="text-base text-white/60 font-light leading-snug">
+                  Analyzing the footage, understanding the narrative arc, and
+                  storyboard review.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 2 -->
+          <div
+            class="group bg-[#360d11] p-6 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
+            <div class="flex items-start gap-4">
+              <div class="p-2 bg-white/10 rounded-lg text-[#fae1c3]">
+                <iconify-icon
+                  icon="solar:scissors-square-linear"
+                  width="24"
+                  height="24"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-xl font-medium tracking-tight uppercase mb-2">
+                  Rough Cut
+                </h3>
+                <p class="text-base text-white/60 font-light leading-snug">
+                  Assembling the spine of the story, selecting best takes, and
+                  establishing pacing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 3 -->
+          <div
+            class="group bg-[#360d11] p-6 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
+            <div class="flex items-start gap-4">
+              <div class="p-2 bg-white/10 rounded-lg text-[#fae1c3]">
+                <iconify-icon
+                  icon="solar:magic-stick-3-linear"
+                  width="24"
+                  height="24"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-xl font-medium tracking-tight uppercase mb-2">
+                  VFX &amp; Motion
+                </h3>
+                <p class="text-base text-white/60 font-light leading-snug">
+                  Adding visual effects, transitions, titles, and keying
+                  graphics.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 4 -->
+          <div
+            class="group bg-[#360d11] p-6 rounded-xl border border-white/5 hover:border-white/10 transition-colors">
+            <div class="flex items-start gap-4">
+              <div class="p-2 bg-white/10 rounded-lg text-[#fae1c3]">
+                <iconify-icon
+                  icon="solar:slider-minimalistic-horizontal-linear"
+                  width="24"
+                  height="24"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-xl font-medium tracking-tight uppercase mb-2">
+                  Color &amp; Sound
+                </h3>
+                <p class="text-base text-white/60 font-light leading-snug">
+                  Professional color grading and immersive sound design
+                  (SFX/Foley).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 5 -->
+          <div
+            class="group bg-[#360d11] p-6 rounded-xl border border-white/5 hover:border-white/10 transition-colors col-span-1 md:col-span-2">
+            <div class="flex items-start gap-4">
+              <div class="p-2 bg-white/10 rounded-lg text-[#fae1c3]">
+                <iconify-icon
+                  icon="solar:upload-track-linear"
+                  width="24"
+                  height="24"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="text-xl font-medium tracking-tight uppercase mb-2">
+                  Render &amp; Delivery
+                </h3>
+                <p class="text-base text-white/60 font-light leading-snug">
+                  Exporting in required formats (4K, Social, Web) and final
+                  quality check.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Color Grading / Editing Section -->
+      <section class="mb-24">
+        <h2 class="font-serif text-4xl md:text-5xl tracking-tight mb-10">
+          color grading
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Case 1: Grading Comparison -->
+          <div class="bg-[#1a0506] p-4 rounded-xl border border-white/5">
+            <div
+              class="flex justify-between text-xs uppercase tracking-widest mb-4 opacity-70">
+              <span>Log / Flat</span>
+              <span>Rec.709 / Grade</span>
+            </div>
+            <div class="grid grid-cols-2 gap-4 h-64">
+              <!-- Before -->
+              <div class="bg-[#2d2d2d] rounded-lg overflow-hidden relative">
+                <div
+                  class="absolute inset-0 flex items-center justify-center opacity-30 z-10">
+                  <span
+                    class="text-xs tracking-widest bg-black/50 px-2 py-1 rounded"
+                    >RAW</span
+                  >
+                </div>
+                <img
+                  src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+                  class="w-full h-full object-cover opacity-60 grayscale brightness-75 contrast-75"
+                  alt="Before Grade" />
+              </div>
+              <!-- After -->
+              <div
+                class="bg-[#0f0f0f] rounded-lg overflow-hidden border border-white/10 relative">
+                <div
+                  class="absolute inset-0 flex items-center justify-center opacity-30 z-10">
+                  <span
+                    class="text-xs tracking-widest bg-black/50 px-2 py-1 rounded"
+                    >FINAL</span
+                  >
+                </div>
+                <img
+                  src="https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+                  class="w-full h-full object-cover saturate-150 contrast-125"
+                  alt="After Grade" />
+              </div>
+            </div>
+            <div class="mt-4">
+              <h4 class="text-lg font-medium">Music Video "Nightlights"</h4>
+              <p class="text-sm opacity-60 font-light">
+                Teal &amp; Orange cinematic look development.
+              </p>
+            </div>
+          </div>
+
+          <!-- Case 2: Timeline View -->
+          <div class="bg-[#1a0506] p-4 rounded-xl border border-white/5">
+            <div
+              class="flex justify-between text-xs uppercase tracking-widest mb-4 opacity-70">
+              <span>Timeline Complexity</span>
+            </div>
+            <div
+              class="h-64 bg-[#0f0f0f] rounded-lg overflow-hidden border border-white/10 relative group">
+              <!-- Abstract representation of a timeline -->
+              <div
+                class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&amp;w=1000&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-60 group-hover:opacity-80 transition-opacity"></div>
+
+              <div
+                class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/90 to-transparent">
+                <div class="flex items-center gap-2 text-[#fae1c3]">
+                  <iconify-icon
+                    icon="solar:layers-minimalistic-linear"></iconify-icon>
+                  <span class="text-xs font-mono"
+                    >Documentary_Final_v04.prproj</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="mt-4">
+              <h4 class="text-lg font-medium">Documentary Edit</h4>
+              <p class="text-sm opacity-60 font-light">
+                Multi-cam editing &amp; extensive sound design layers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Gallery Section -->
+      <section class="mb-24">
+        <h2 class="font-serif text-4xl md:text-5xl tracking-tight mb-10">
+          selected projects
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <!-- Main Showreel (Large Square) -->
+          <div
+            class="col-span-2 row-span-2 relative aspect-square bg-[#360d11] rounded-2xl overflow-hidden border border-white/5 group cursor-pointer">
+            <img
+              src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              alt="Showreel" />
+            <div
+              class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+              <div
+                class="w-16 h-16 rounded-full bg-white/10 backdrop-blur-sm flex items-center justify-center border border-white/20 group-hover:scale-110 transition-transform">
+                <iconify-icon
+                  icon="solar:play-linear"
+                  width="32"
+                  class="text-white ml-1"></iconify-icon>
+              </div>
+            </div>
+            <div
+              class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black via-black/50 to-transparent">
+              <span class="text-2xl font-serif">Main Showreel 2024</span>
+              <span class="block text-sm opacity-70 font-light mt-1"
+                >Compilation of best works</span
+              >
+            </div>
+          </div>
+
+          <!-- Vertical Video (Reels/TikTok) -->
+          <div
+            class="col-span-1 aspect-[9/16] bg-[#360d11] rounded-2xl overflow-hidden border border-white/5 relative group cursor-pointer">
+            <img
+              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+              class="w-full h-full object-cover"
+              alt="Fashion Film" />
+            <div
+              class="absolute top-2 right-2 p-1 bg-black/50 rounded backdrop-blur-sm">
+              <iconify-icon
+                icon="solar:clapperboard-play-linear"
+                class="text-white text-xs"></iconify-icon>
+            </div>
+            <div
+              class="absolute bottom-4 left-4 right-4 bg-black/50 backdrop-blur-md rounded-lg p-2 text-center border border-white/10">
+              <span class="text-xs font-medium">Fashion Short</span>
+            </div>
+          </div>
+
+          <!-- Vertical Video (Stories) -->
+          <div
+            class="col-span-1 aspect-[9/16] bg-[#360d11] rounded-2xl overflow-hidden border border-white/5 relative group cursor-pointer">
+            <img
+              src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?q=80&amp;w=1000&amp;auto=format&amp;fit=crop"
+              class="w-full h-full object-cover"
+              alt="Travel Vlog" />
+            <div
+              class="absolute top-2 right-2 p-1 bg-black/50 rounded backdrop-blur-sm">
+              <iconify-icon
+                icon="solar:videocamera-record-linear"
+                class="text-white text-xs"></iconify-icon>
+            </div>
+            <div
+              class="absolute bottom-4 left-4 right-4 bg-black/50 backdrop-blur-md rounded-lg p-2 text-center border border-white/10">
+              <span class="text-xs font-medium">Travel Reel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collaboration Section -->
+      <section
+        class="relative bg-gradient-to-r from-[#4a1217] to-[#2d0a0e] rounded-3xl p-8 md:p-12 overflow-hidden border border-white/5 shadow-2xl">
+        <!-- Background Decoration -->
+        <div
+          class="absolute top-0 right-0 w-96 h-96 bg-red-500/10 rounded-full blur-[100px]"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 relative z-10">
+          <div class="flex flex-col justify-between h-full">
+            <div>
+              <h2
+                class="font-serif text-4xl md:text-5xl lg:text-6xl tracking-tight mb-6">
+                Let's Create
+              </h2>
+              <p
+                class="text-xl font-light leading-relaxed text-[#f0dcc5] max-w-md mb-8">
+                Need a high-end commercial, a dynamic music video, or engaging
+                social media content?
+                <br /><br />
+                Reach out, and let's turn your footage into a masterpiece.
+              </p>
+            </div>
+
+            <div class="flex gap-8 mt-4">
+              <div class="flex flex-col items-center gap-2">
+                <div
+                  class="w-24 h-24 bg-white p-2 rounded-xl flex items-center justify-center">
+                  <iconify-icon
+                    icon="solar:letter-linear"
+                    width="48"
+                    class="text-[#2b0b0e]"></iconify-icon>
+                </div>
+                <span
+                  class="text-[10px] tracking-widest opacity-60 uppercase flex items-center gap-1"
+                  >email me</span
+                >
+              </div>
+              <div class="flex flex-col items-center gap-2">
+                <div
+                  class="w-24 h-24 bg-white p-2 rounded-xl flex items-center justify-center">
+                  <iconify-icon
+                    icon="solar:brand-telegram-linear"
+                    width="48"
+                    class="text-[#2b0b0e]"></iconify-icon>
+                </div>
+                <span
+                  class="text-[10px] tracking-widest opacity-60 uppercase flex items-center gap-1"
+                  >telegram</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center relative">
+            <!-- Circle Portrait -->
+            <div class="relative w-64 h-64 md:w-80 md:h-80">
+              <div
+                class="absolute inset-0 rounded-full border border-white/10 scale-110"></div>
+              <div
+                class="absolute inset-0 rounded-full border border-white/5 scale-125"></div>
+              <div
+                class="w-full h-full rounded-full overflow-hidden border-2 border-[#fae1c3]/20 shadow-2xl relative">
+                <img
+                  src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&amp;w=1887&amp;auto=format&amp;fit=crop"
+                  class="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
+                  alt="Editor" />
+              </div>
+            </div>
+
+            <div
+              class="absolute bottom-0 right-0 md:-right-4 md:-bottom-4 text-[#fae1c3] font-serif text-xl tracking-[0.2em] uppercase opacity-80">
+              Director
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
